@@ -325,6 +325,7 @@ If this list helps your research, please ⭐ and cite:
 
 | Title | Pub. & Date | Code / Project URL |
 |---|---|---|
+| [DriveVA: Video Action Models are Zero-Shot Drivers](https://link.springer.com/chapter/10.1007/978-3-032-37718-0_19) | ECCV 2026 | [![Star](https://img.shields.io/github/stars/xiaomi-mlab/DriveVA.svg?style=social&label=Star)](https://github.com/xiaomi-mlab/DriveVA) |
 | [Video generation models as world simulators](https://openai.com/research/video-generation-models-as-world-simulators) | OpenAI Research (2024) | [Website](https://openai.com/research/video-generation-models-as-world-simulators) |
 | [GPT-4 technical report](https://arxiv.org/abs/2303.08774) | arXiv 2023 | — |
 | [Visual Instruction Tuning](https://arxiv.org/abs/2304.08485) | NeurIPS 2023 | [![Star](https://img.shields.io/github/stars/haotian-liu/LLaVA.svg?style=social&label=Star)](https://github.com/haotian-liu/LLaVA) |
