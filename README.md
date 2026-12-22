@@ -228,6 +228,7 @@ If this list helps your research, please ⭐ and cite:
 | [Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces](https://arxiv.org/abs/2412.14171) | CVPR 2025 | [Website](https://vision-x-nyu.github.io/thinking-in-space.github.io/) |
 | [A Survey of Large Language Model-Powered Spatial Intelligence Across Scales](https://arxiv.org/abs/2504.09848) | arXiv 2025 | — |
 | [AI's Blind Spots: Geographic Knowledge and Diversity Deficit in Generated Urban Scenario](https://arxiv.org/pdf/2506.16898) | arXiv 2025 | — |
+| [Zero-shot World Models Are Developmentally Efficient Learners](https://arxiv.org/abs/2604.10333) | arXiv 2026 | [![Star](https://img.shields.io/github/stars/awwkl/ZWM.svg?style=social&label=Star)](https://github.com/awwkl/ZWM) |
 | [Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models](https://arxiv.org/pdf/2506.14674) | arXiv 2025 | — |
 
 ## 4 Future Prediction of the Physical World
