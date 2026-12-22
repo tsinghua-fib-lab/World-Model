@@ -229,6 +229,7 @@ If this list helps your research, please ⭐ and cite:
 | [A Survey of Large Language Model-Powered Spatial Intelligence Across Scales](https://arxiv.org/abs/2504.09848) | arXiv 2025 | — |
 | [AI's Blind Spots: Geographic Knowledge and Diversity Deficit in Generated Urban Scenario](https://arxiv.org/pdf/2506.16898) | arXiv 2025 | — |
 | [Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models](https://arxiv.org/pdf/2506.14674) | arXiv 2025 | — |
+| [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) | arXiv 2026 | [Project](https://neuroailab.github.io/psi-website/blog/psi-0-6.html) · [GitHub](https://github.com/neuroailab/psi-0.6) |
 
 ## 4 Future Prediction of the Physical World
 
